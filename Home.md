@@ -5,49 +5,64 @@
 **Project Name:** Whispers of Deception - Mute & Pursuit
 
 **Development Tools:**
-- Android Studio
-- Java
-- Firebase (Authentication and Realtime Database)
-- Agira Voice SDK
+- **IDE:**  Android Studio
+- **Programming Language:** Java
+- **Backend:** Firebase (Authentication and Realtime Database)
+- **Voice SDK** Agora Voice SDK
 
 **Development Duration:** 2 Weeks
 
 ## Description
 
-Whispers of Deception is an Android gaming app that combines voice-based interactions and social deduction gameplay. The game takes place in a single room accommodating a maximum of 10 players. Within this room, there are 5 different radio servers where players are randomly placed. One player among them is an imposter with the goal of eliminating other players by vocally declaring 'kill PlayerName'. The challenge for the other players is to navigate through the radio servers, communicate through voice chat, and identify the imposter based on spoken 'kills'.
+Whispers of Deception revolutionizes mobile gaming, seamlessly blending voice-based interactions with captivating social deduction gameplay. The app immerses upto 10 players users in a single room with 5 distinctive radio servers, setting the stage for an engaging and dynamic experience.
 
-## Key Features
+At its core, one player becomes the imposter, tasked with eliminating others through vocal 'kill PlayerName' declarations. Players strategically navigate between radio servers, utilizing real-time voice chat to decipher the imposter's identity from spoken clues. The game's brilliance extends beyond navigation, fostering alliances, strategic planning, and outsmarting the imposter through voice-based interactions.
 
-### [Splash Screen (MainActivity.java)](link-to-source-code)
-- Displays a splash screen when the app is launched.
+Whispers of Deception transforms communication into a survival strategy, creating an immersive environment where players must unravel the imposter's identity. More than a mobile game, it represents a social experiment, intertwining communication, strategy, and deduction to redefine gaming. The user-friendly interface and dynamic voice chat invite players to fully immerse themselves in a world of intriguing deception and deduction, embarking on a suspenseful journey of strategy and camaraderie.
 
-### [User Signup (playerData.java)](link-to-source-code)
-- Allows users to enter a username and sign up.
-- Validates username input, checks for internet connectivity, and ensures a minimum username length of 4 characters.
-- Utilizes Firebase Authentication for anonymous user signup.
+**Key Features:**
 
-### [Home Screen (home.java)](link-to-source-code)
-- Provides options to host/join a room and change settings.
-- Checks user authentication status using Firebase.
-- Initiates background music through AudioService.
+1. **User Signup (playerData.java):**
+   - Facilitates user signup with a minimum 4-character username requirement.
+   - Validates input and checks for internet connectivity.
+   - Utilizes Firebase Authentication for seamless anonymous user signup.
 
-### [Room Selection (rooms.java)](link-to-source-code)
-- Displays multiple rooms where users can join.
-- Utilizes Firebase Realtime Database to manage rooms and players.
-- Implements a token builder (app.java) to generate unique tokens for room access.
+2. **Home Screen (home.java):**
+   - Offers hosting/joining room options and settings modification.
+   - Authenticates users via Firebase.
+   - Initiates background music through AudioService for an immersive experience.
 
-### [Playground (playground.java)](link-to-source-code)
-- Represents the actual gameplay area.
-- Implements the social deduction game mechanics.
-- Enables voice chat and player interactions within radio servers.
+3. **Room Selection (rooms.java):**
+   - Displays multiple rooms for user selection.
+   - Manages rooms and players using Firebase Realtime Database.
+   - Implements token builder (app.java) for generating unique access tokens.
 
-### [Token Builder (app.java)](link-to-source-code)
-- Generates unique tokens for room access.
-- Used in the room creation process.
+4. **Playground (Playground.java):**
+   - Represents the core gameplay area.
+   - Implements engaging social deduction mechanics with voice chat within 5 radio servers.
 
-### [Background Music (audioservice.java)](link-to-source-code)
-- Runs in the background to provide music during gameplay.
-- Utilizes Android Service for background execution.
+5. **Token Builder (app.java):**
+   - Generates vital voice chat tokens during the room hosting process.
+
+6. **Background Music (audioservice.java):**
+   - Utilizes Android Service for background execution, enhancing gameplay with seamless music.
+
+**Additional Key Features:**
+
+1. **Radio Servers:**
+   - Incorporates five distinct radio servers in all hosted rooms for enhanced navigation and gameplay diversity.
+
+2. **Voice-Based Interactions:**
+   - Integrates Agora Voice SDK for fluid voice chat functionality.
+   - Includes mute and unmute mic buttons, granting players control over their audio.
+
+3. **Social Deduction Mechanics:**
+   - Implements the imposter's ability to eliminate others through vocal commands.
+   - Challenges players to identify the imposter based on voice recognition.
+
+4. **Minimalistic Design:**
+   - Streamlines the gaming experience.
+   - Focuses on radio server navigation, minimizing intricate player movements.
 
 ## Firebase Integration
 
@@ -65,7 +80,7 @@ Whispers of Deception is an Android gaming app that combines voice-based interac
 
 - **Week 1: Project Setup and Design**
   - Setup Android Studio project.
-  - Design app layout and UI components.
+  - Design app layout and UI components and other Game assets.
   - Implement user authentication with Firebase.
 
 - **Week 2: Gameplay Mechanics and Optimization**
@@ -73,19 +88,12 @@ Whispers of Deception is an Android gaming app that combines voice-based interac
   - Integrate voice chat functionality.
   - Optimize code for performance.
 
-### Source Code Structure
+### Source Code
 
 - **[Link to GitHub Repository](https://github.com/realpxd/WOD)**
-- **[MainActivity.java Source Code](link-to-source-code)**
-- **[playerData.java Source Code](link-to-source-code)**
-- **[home.java Source Code](link-to-source-code)**
-- **[rooms.java Source Code](link-to-source-code)**
-- **[playground.java Source Code](link-to-source-code)**
-- **[app.java Source Code](link-to-source-code)**
-- **[audioservice.java Source Code](link-to-source-code)**
 
 ## Conclusion
 
-Whispers of Deception offers an engaging and interactive gaming experience with a focus on voice-based interactions and social deduction gameplay. The combination of Android Studio, Java, Firebase, and Agira Voice SDK ensures a smooth and immersive gaming environment. The project successfully reached completion within a tight timeframe of 2 weeks, delivering a unique and enjoyable gaming app for Android users.
+Whispers of Deception offers an engaging and interactive gaming experience with a focus on voice-based interactions and social deduction gameplay. The combination of Android Studio, Java, Firebase, and Agora Voice SDK ensures a smooth and immersive gaming environment. The project successfully reached completion within a tight timeframe of 2 weeks, delivering a unique and enjoyable gaming app for Android users.
 
-Feel free to explore the [source code](link-to-repository) for more details on the implementation.
+Feel free to explore the [source code](https://github.com/realpxd/WOD/) for more details on the implementation.
