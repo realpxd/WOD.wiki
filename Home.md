@@ -92,6 +92,42 @@ Whispers of Deception transforms communication into a survival strategy, creatin
 
 - **[Link to GitHub Repository](https://github.com/realpxd/WOD)**
 
+## Database Structure
+users //root - 1
+
+│
+
+└── "Player uid"
+
+    ├── username: "value"
+
+verifyAvailableRooms //root - 2
+
+    └── room1
+
+        ├── isRoomStarted: boolean
+
+        ├── players
+        │   └── "player uid"
+        │       ├── role: "player role"
+        │       └── username: "value"
+        
+        ├── rs (Radio Servers)
+        │   ├── rs1
+        │   │   └── key: "channel_key_for_agora_voice"
+        │   ├── rs2
+        │   │   └── key: "channel_key_for_agora_voice"
+        │   ├── rs3
+        │   │   └── key: "channel_key_for_agora_voice"
+        │   ├── rs4
+        │   │   └── key: "channel_key_for_agora_voice"
+        │   └── rs5
+        │       └── key: "channel_key_for_agora_voice"
+        │
+        └── [nothing]
+
+
+
 ## Conclusion
 
 Whispers of Deception offers an engaging and interactive gaming experience with a focus on voice-based interactions and social deduction gameplay. The combination of Android Studio, Java, Firebase, and Agora Voice SDK ensures a smooth and immersive gaming environment. The project successfully reached completion within a tight timeframe of 2 weeks, delivering a unique and enjoyable gaming app for Android users.
