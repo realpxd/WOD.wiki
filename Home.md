@@ -93,7 +93,14 @@ Whispers of Deception transforms communication into a survival strategy, creatin
 - **[Link to GitHub Repository](https://github.com/realpxd/WOD)**
 
 ## Database Structure
-users //root - 1
+
+broadcastingInformation //root - 1
+
+├── didImposterLeft: false
+
+└── isEmergencyMeetingTriggered: true
+
+users //root - 2
 
 │
 
@@ -101,7 +108,7 @@ users //root - 1
 
     ├── username: "value"
 
-verifyAvailableRooms //root - 2
+verifyAvailableRooms //root - 3
 
     └── room1
 
