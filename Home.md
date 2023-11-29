@@ -78,15 +78,20 @@ Whispers of Deception transforms communication into a survival strategy, creatin
 
 ### Development Timeline
 
-- **Week 1: Project Setup and Design**
+- **Week 1 & 2: Project Setup and Design**
   - Setup Android Studio project.
   - Design app layout and UI components and other Game assets.
   - Implement user authentication with Firebase.
 
-- **Week 2: Gameplay Mechanics and Optimization**
+- **Week 3 & 4: Gameplay Mechanics and Optimization**
   - Develop the core gameplay mechanics.
   - Integrate voice chat functionality.
   - Optimize code for performance.
+
+- **End of Week 4: In-game Role distributions and Project documentation**
+  - Develop the in-game role mechanics for users (imposter , crewmate & dead).
+  - Further optimization of overall project
+  - Prepare Documentation.
 
 ### Source Code
 
