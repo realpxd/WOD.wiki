@@ -10,7 +10,7 @@
 - **Backend:** Firebase (Authentication and Realtime Database)
 - **Voice SDK** Agora Voice SDK
 
-**Development Duration:** 2 Weeks
+**Development Duration:** 4 Weeks
 
 ## Description
 
@@ -142,6 +142,6 @@ verifyAvailableRooms //root - 3
 
 ## Conclusion
 
-Whispers of Deception offers an engaging and interactive gaming experience with a focus on voice-based interactions and social deduction gameplay. The combination of Android Studio, Java, Firebase, and Agora Voice SDK ensures a smooth and immersive gaming environment. The project successfully reached completion within a tight timeframe of 2 weeks, delivering a unique and enjoyable gaming app for Android users.
+Whispers of Deception offers an engaging and interactive gaming experience with a focus on voice-based interactions and social deduction gameplay. The combination of Android Studio, Java, Firebase, and Agora Voice SDK ensures a smooth and immersive gaming environment. The project successfully reached completion within a tight timeframe of 4 weeks, delivering a unique and enjoyable gaming app for Android users.
 
 Feel free to explore the [source code](https://github.com/realpxd/WOD/) for more details on the implementation.
